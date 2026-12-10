@@ -1,0 +1,73 @@
+{
+  "random_forest": {
+    "Accuracy": 0.7601135557132718,
+    "Precision": 0.5346153846153846,
+    "Recall": 0.7433155080213903,
+    "F1": 0.6219239373601789,
+    "ROC-AUC": 0.8388126792218865
+  },
+  "xgboost": {
+    "Accuracy": 0.7608232789212207,
+    "Precision": 0.5370741482965932,
+    "Recall": 0.7165775401069518,
+    "F1": 0.6139747995418099,
+    "ROC-AUC": 0.8276886512180629
+  },
+  "lightgbm": {
+    "Accuracy": 0.759403832505323,
+    "Precision": 0.5332068311195446,
+    "Recall": 0.7513368983957219,
+    "F1": 0.6237513873473918,
+    "ROC-AUC": 0.8376695342168489
+  },
+  "catboost": {
+    "Accuracy": 0.7487579843860894,
+    "Precision": 0.5186567164179104,
+    "Recall": 0.7433155080213903,
+    "F1": 0.610989010989011,
+    "ROC-AUC": 0.8408793820558527
+  },
+  "stacking_bonus": {
+    "Accuracy": 0.7579843860894251,
+    "Precision": 0.5295169946332737,
+    "Recall": 0.7914438502673797,
+    "F1": 0.6345123258306538,
+    "ROC-AUC": 0.8412384716732542
+  },
+  "lightgbm_tuned": {
+    "Accuracy": 0.7423704755145494,
+    "Precision": 0.5094017094017094,
+    "Recall": 0.7967914438502673,
+    "F1": 0.62148070907195,
+    "ROC-AUC": 0.8458549691286263
+  },
+  "best_model": "LightGBM (Optuna)",
+  "best_roc_auc": 0.8458549691286263,
+  "baseline_roc_auc": 0.8376695342168489,
+  "cv_roc_auc": 0.8489021531894055,
+  "best_params": {
+    "n_estimators": 300,
+    "num_leaves": 90,
+    "max_depth": 3,
+    "learning_rate": 0.02048670782481656,
+    "subsample": 0.6159193101687342,
+    "colsample_bytree": 0.7171900874688986,
+    "min_child_samples": 14,
+    "reg_alpha": 1.1619966892482163,
+    "reg_lambda": 0.2630156930340903
+  },
+  "training_times_sec": {
+    "Random Forest": 1.63214111328125,
+    "XGBoost": 0.6899802684783936,
+    "LightGBM": 0.25738978385925293,
+    "CatBoost": 1.5964925289154053
+  },
+  "optuna_trials": 30,
+  "optuna_time_sec": 47.356181383132935,
+  "dataset": {
+    "rows": 7043,
+    "features": 23,
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}
